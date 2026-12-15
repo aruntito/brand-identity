@@ -1,0 +1,90 @@
+---
+name: brand-identity
+description: Build a brand identity people recognise and trust. Use when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. Covers: position first; name short, ownable, spellable aloud, checked for trademark and; visual identity from a named thesis, not trend copies; voice defined with examples. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+license: MIT
+metadata:
+  author: Arun Dharavath
+  version: "0.1.0"
+---
+
+# Brand Identity
+
+A brand is what people remember when you are not in the room. Generic is invisible.
+
+## The method
+
+1. Position first: who it is for, what it replaces, why it wins, in one sentence.
+2. Name short, ownable, spellable aloud, checked for trademark and domain conflicts.
+3. Visual identity from a named thesis, not trend copies; consistent across every surface.
+4. Voice defined with examples: words you use, words you never use.
+5. Apply everywhere or nowhere; half-branded reads as unfinished.
+6. Never invent history, users or awards to look established.
+
+## Rules
+
+- Copying a famous brand's look borrows their trust and your legal risk.
+- Recognition compounds; redesigns reset it. Change rarely, deliberately.
+- Teach the reflex: position, name, thesis, consistency.
+
+## When to use this
+
+Use brand-identity when when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Build a brand identity people recognise and trust.
+
+**Why:** A brand is what people remember when you are not in the room. Generic is invisible. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: Position first; Name short, ownable, spellable aloud, checked for trademark and domain conflicts; Visual identity from a named thesis, not trend copies; consistent across every surface; Voice defined with examples; Apply everywhere or nowhere; half-branded reads as unfinished; Never invent history, users or awards to look established; Position first; Name short, ownable, spellable aloud, checked for trademark and domain conflicts; Visual identity from a named thesis, not trend copies; consistent across every surface; Voice defined with examples; Apply everywhere or nowhere; half-branded reads as unfinished; Never invent history, users or awards to look established. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Position first"] --> S1["Name short ownable spellable aloud checked"] --> S2["Visual identity from a named thesis not tr"] --> S3["Voice defined with examples"] --> S4["Apply everywhere or nowhere"] --> S5["Never invent history users or awards to lo"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Position first: who it is for, what it replaces, why it wins, in one sentence.
+2. Name short, ownable, spellable aloud, checked for trademark and domain conflicts.
+3. Visual identity from a named thesis, not trend copies; consistent across every surface.
+4. Voice defined with examples: words you use, words you never use.
+5. Apply everywhere or nowhere; half-branded reads as unfinished.
+6. Never invent history, users or awards to look established.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Copying a famous brand's look borrows their trust and your legal risk.
+- Recognition compounds; redesigns reset it. Change rarely, deliberately.
+- Teach the reflex: position, name, thesis, consistency.
+
+## Finish checklist
+
+- [ ] Position first
+- [ ] Name short ownable spellable aloud checked
+- [ ] Visual identity from a named thesis not tr
+- [ ] Voice defined with examples
+- [ ] Apply everywhere or nowhere
+- [ ] Never invent history users or awards to lo
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear

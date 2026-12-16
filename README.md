@@ -2,7 +2,7 @@
 
 Build a brand identity people recognise and trust. Use when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. Covers position first; name short, ownable, spellable aloud, checked for trademark and; visual identity from a named thesis, not trend copies; voice defined with examples. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/brand-identity
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -47,7 +45,7 @@ Use brand-identity when naming, logo direction, voice, visual identity, or when 
 
 **Who:** Anyone doing this work with an AI agent, especially when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Position first: who it is for, what it replaces, why it wins, in one sentence. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Position first: who it is for, what it replaces, why it wins, in one sentence. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -68,22 +66,22 @@ Read it top to bottom. Each box in brand identity must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are naming, logo direction, voice, visual identity, or when a product looks generic and forgettable. A careful run:
 
-1. Position first: who it is for, what it replaces, why it wins, in one sentence.
-2. Name short, ownable, spellable aloud, checked for trademark and domain conflicts.
-3. Visual identity from a named thesis, not trend copies; consistent across every surface.
-4. Voice defined with examples: words you use, words you never use.
-5. Apply everywhere or nowhere; half-branded reads as unfinished.
-6. Never invent history, users or awards to look established.
+1. Position first: who it is for, what it replaces, why it wins, in one sentence.. Evidence noted before moving on.
+2. Name short, ownable, spellable aloud, checked for trademark and domain conflicts.. Evidence noted before moving on.
+3. Visual identity from a named thesis, not trend copies; consistent across every surface.. Evidence noted before moving on.
+4. Voice defined with examples: words you use, words you never use.. Evidence noted before moving on.
+5. Apply everywhere or nowhere; half-branded reads as unfinished.. Evidence noted before moving on.
+6. Never invent history, users or awards to look established.. Evidence noted before moving on.
 
-The output is the brand identity result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the brand-identity result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Copying a famous brand's look borrows their trust and your legal risk.
-- Recognition compounds; redesigns reset it. Change rarely, deliberately.
-- Teach the reflex: position, name, thesis, consistency.
+- Ignoring this rule: copying a famous brand's look borrows their trust and your legal risk.
+- Ignoring this rule: recognition compounds; redesigns reset it. Change rarely, deliberately.
+- Ignoring this rule: teach the reflex: position, name, thesis, consistency.
 
 ## Finish checklist
 
@@ -101,13 +99,13 @@ The output is the brand identity result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 541 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 540 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for brand identity: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -132,9 +130,9 @@ You get at the end: the brand identity work finished, proof it was checked live,
 
 ## Common mistakes
 
-- Copying a famous brand's look borrows their trust and your legal risk.
-- Recognition compounds; redesigns reset it. Change rarely, deliberately.
-- Teach the reflex: position, name, thesis, consistency.
+- Rushing past step 1 (position first: who it is for, what it replaces, why it wins, in one sentence.) because the output already looks finished.
+- Rushing past step 2 (name short, ownable, spellable aloud, checked for trademark and domain conflicts.) because the output already looks finished.
+- Rushing past step 3 (visual identity from a named thesis, not trend copies; consistent across every surface.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -152,10 +150,6 @@ Stop before the damage spreads. For brand-identity, first protect what cannot be
 
 Pair brand-identity with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
